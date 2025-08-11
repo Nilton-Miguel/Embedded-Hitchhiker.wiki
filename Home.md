@@ -12,4 +12,4 @@ ATMEL foi a criadora do ATMega328P que causou um impacto revolucionário como co
 
 Os chips e kits de desenvolvimento dessa empresa aqui estudados são:
 
-[ATMega328P com AVR assembly e AVRDUDE via Microchip Studio](ATMega328P com AVR assembly e AVRDUDE via Microchip Studio)
+[ATMega328P com AVR assembly e AVRDUDE via Microchip Studio](./ATMega328P com AVR assembly e AVRDUDE via Microchip Studio)
