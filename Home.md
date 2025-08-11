@@ -1,1 +1,3 @@
-Welcome to the Embedded-Hitchhiker wiki!
+Olá, me chamo Miguel Guimarães e curso Engenharia Eletrônica pela Universidade Tecnológica Federal do Paraná campus Curitiba.
+
+Seja bem vindo à documentação dos meus estudos em Sistemas Embarcados, a proposta deste repositório é explorar diferentes kits de desenvolvimento, arquiteturas e fabricantes, utilizando de uma variedade de ambientes de desenvolvimento e frameworks para programá-los, para fins didáticos e entendimento de hardware e software.
