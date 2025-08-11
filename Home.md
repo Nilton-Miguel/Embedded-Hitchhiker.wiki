@@ -4,7 +4,7 @@ Seja bem vindo à documentação dos meus estudos em Sistemas Embarcados, a prop
 
 Você pode conferir as plataformas que tenho documentadas na sequência:
 
-# ATMEL
+# ATMEL | Microchip Technology
 
 ATMEL foi a criadora do ATMega328P que causou um impacto revolucionário como coração do Arduino Uno, que transformou a entrada dos entusiastas no mundo dos microcontroladores e ideais democráticos de espaço maker, em 2016 foi adquirida pela Microchip Technology.
 
@@ -12,4 +12,4 @@ ATMEL foi a criadora do ATMega328P que causou um impacto revolucionário como co
 
 Os chips e kits de desenvolvimento dessa empresa aqui estudados são:
 
-[ATMega328P com AVR assembly e AVRDUDE via Microchip Studio](https://github.com/Nilton-Miguel/Embedded-Hitchhiker/wiki/ATMega328P-com-AVR-assembly-e-AVRDUDE-via-Microchip-Studio)
+[ATMega328P com Arduino Uno R3, AVR assembly e AVRDUDE via Microchip Studio](https://github.com/Nilton-Miguel/Embedded-Hitchhiker/wiki/ATMega328P-com-AVR-assembly-e-AVRDUDE-via-Microchip-Studio)
